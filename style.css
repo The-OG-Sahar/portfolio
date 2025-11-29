@@ -1,0 +1,63 @@
+/* Body & Background */
+body {
+    scroll-behavior: smooth;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color:#fff;
+    background: linear-gradient(135deg, #0c0c0c, #0f1115, #1a1f24);
+    background-size: 200% 200%;
+    animation: bgAnimate 30s ease infinite;
+    overflow-x: hidden;
+}
+
+@keyframes bgAnimate {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+}
+
+/* Header */
+header { display:flex; justify-content:center; margin:30px 0; }
+.logo-intro { display:flex; align-items:center; gap:40px; }
+.logo {
+    width:180px; height:180px; border-radius:50%;
+    box-shadow: 0 0 30px #00ffe0, 0 0 50px #ff00aa;
+}
+.intro-text h1 { font-size:3rem; margin:0; text-shadow: 0 0 15px #00ffe0, 0 0 25px #ff00aa; }
+.intro-text p { max-width:650px; font-size:1.2rem; line-height:1.5; }
+
+/* Navigation */
+nav ul { display:flex; justify-content:center; gap:30px; list-style:none; margin-bottom:40px; padding:0; }
+nav a { color:#00ffe0; text-decoration:none; font-weight:bold; }
+nav a:hover { text-decoration:underline; }
+
+/* Section Titles */
+h2 { text-align:center; margin:50px 0 20px; color:#00ffe0; text-shadow:0 0 10px #ff00aa; }
+
+/* Icon Grid */
+.icon-grid, .cert-grid {
+    display:flex; flex-wrap:wrap; gap:30px; justify-content:center;
+}
+.icon-grid div, .cert-grid div {
+    text-align:center; flex:0 0 150px; background: rgba(20,20,30,0.85);
+    padding:15px; border-radius:15px; box-shadow:0 0 15px #00ffe0,0 0 25px #ff00aa;
+}
+.icon-grid img, .cert-grid img {
+    width:130px; height:130px; object-fit:contain;
+    transition: transform 0.3s, filter 0.3s;
+}
+.icon-grid img:hover, .cert-grid img:hover { transform:scale(1.15); filter:drop-shadow(0 0 20px #00ffea); }
+.icon-grid p, .cert-grid p { margin-top:10px; font-size:1rem; font-weight:bold; color:#00ffea; text-shadow:0 0 5px #00ffea; }
+
+/* Projects & Hackathons */
+.projects-grid, .hackathon-card { display:flex; flex-wrap:wrap; justify-content:center; gap:30px; }
+.project-card, .hackathon-card, .research-card { 
+    background: rgba(20,20,30,0.85); padding:20px; border-radius:15px; 
+    text-align:center; box-shadow:0 0 15px #00ffe0,0 0 25px #ff00aa; width:300px; 
+}
+.project-card a, .hackathon-card a, .research-card a { color:#00ffe0; text-decoration:none; font-weight:bold; }
+.project-card a:hover, .hackathon-card a:hover, .research-card a:hover { text-decoration:underline; }
+
+/* Contact */
+#contact { text-align:center; margin:50px 0; }
+#contact a { color:#00ffe0; text-decoration:none; font-weight:bold; }
+#contact a:hover { text-decoration:underline; }
